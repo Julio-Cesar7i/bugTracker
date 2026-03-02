@@ -3,7 +3,7 @@
 Sistema de rastreamento de bugs em projetos de software com autenticação JWT e autorização por perfis.
 
 ## Alunos
- - Julio Cesar Cosme Pinto - 20221038060028
+ - Julio Cesar Cosme Pinto 
 
 ## Tecnologias
 
