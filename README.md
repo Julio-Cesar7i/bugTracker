@@ -2,6 +2,9 @@
 
 Sistema de rastreamento de bugs em projetos de software com autenticação JWT e autorização por perfis.
 
+## Alunos
+ - Julio Cesar Cosme Pinto - 20221038060028
+
 ## Tecnologias
 
 Node.js 22, Express 4, TypeScript 5, TypeORM, PostgreSQL 17, JWT, bcryptjs, class-validator, Docker.
